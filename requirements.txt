@@ -1,0 +1,19 @@
+# Web Framework
+fastapi
+uvicorn
+pydantic
+
+# Data Manipulation
+pandas
+numpy
+openpyxl  
+
+# Machine Learning & Forecasting
+scikit-learn
+xgboost
+prophet
+statsmodels
+tensorflow
+
+# Model Serialization
+joblib
